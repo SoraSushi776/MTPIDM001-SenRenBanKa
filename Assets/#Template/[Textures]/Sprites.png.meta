@@ -6,7 +6,7 @@ TextureImporter:
   serializedVersion: 12
   mipmaps:
     mipMapMode: 0
-    enableMipMap: 1
+    enableMipMap: 0
     sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
@@ -36,9 +36,9 @@ TextureImporter:
     filterMode: 1
     aniso: 1
     mipBias: 0
-    wrapU: 0
-    wrapV: 0
-    wrapW: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
@@ -67,7 +67,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 1024
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -106,6 +106,18 @@ TextureImporter:
     maxTextureSize: 1024
     resizeAlgorithm: 0
     textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
     textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
@@ -390,7 +402,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GuidanceBox
+      name: GuidelineBox
       rect:
         serializedVersion: 2
         x: 331
@@ -411,7 +423,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GuidanceLine
+      name: Guideline
       rect:
         serializedVersion: 2
         x: 247
@@ -432,13 +444,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GuidanceLine_On
+      name: Guideline_On
       rect:
         serializedVersion: 2
         x: 429
         y: 425
         width: 59
-        height: 40
+        height: 41
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -453,11 +465,11 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: GuidanceLine_Off
+      name: Guideline_Off
       rect:
         serializedVersion: 2
         x: 448
-        y: 383
+        y: 384
         width: 59
         height: 40
       alignment: 0
@@ -503,7 +515,7 @@ TextureImporter:
         width: 129
         height: 148
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
@@ -530,12 +542,10 @@ TextureImporter:
       Information: -215791271
       Language: -1009367184
       Like: -85718324
-      GuidanceLine: -1133118154
       Sound_Off: -161607594
       40%: 899342973
-      GuidanceLine_Off: 1075185075
       Continue: -2109408321
-      GuidanceBox: 1718332546
+      Guideline_On: 460811797
       VSync: 1655235000
       Quality: -132606897
       20%: -1540207426
@@ -546,15 +556,17 @@ TextureImporter:
       Restart: -1602473728
       Frame1: -1755516083
       70%: 880511831
+      Guideline: -1133118154
+      Guideline_Off: 1075185075
       80%: -1871139547
       Settings: -1810965371
+      GuidelineBox: 1718332546
       Background1: -239671630
       Switch: 1192816144
       30%: -185803034
       50%: -1533602015
       Search: 267803680
       Gem: 1440001233
-      GuidanceLine_On: 460811797
   spritePackingTag: 
   pSDRemoveMatte: 0
   pSDShowRemoveMatteOption: 0

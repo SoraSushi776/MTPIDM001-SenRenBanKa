@@ -18,10 +18,17 @@ namespace DancingLineFanmade.Trigger
         [SerializeField] private bool follow = true;
         [SerializeField, MinValue(0f)] private float duration = 2f;
         [SerializeField] private bool useCurve = false;
-        [SerializeField, ShowIf("@useCurve == false")] private Ease ease = Ease.InOutSine;
-        [SerializeField, ShowIf("@useCurve == true")] private AnimationCurve curve = AnimationCurve.Linear(0f, 0f, 1f, 1f);
+
+        [SerializeField, ShowIf("@useCurve == false")]
+        private Ease ease = Ease.InOutSine;
+
+        [SerializeField, ShowIf("@useCurve == true")]
+        private AnimationCurve curve = AnimationCurve.Linear(0f, 0f, 1f, 1f);
+
         [SerializeField] private RotateMode mode = RotateMode.FastBeyond360;
         [SerializeField] private bool canBeTriggered = true;
+
+        public Vector3 Rotation => rotation;
 
         private void Start()
         {
@@ -33,7 +40,8 @@ namespace DancingLineFanmade.Trigger
             if (other.CompareTag("Player") && canBeTriggered)
             {
                 follower.follow = follow;
-                follower.Trigger(offset, rotation, scale, fieldOfView, duration, ease, mode, onFinished, useCurve, curve);
+                follower.Trigger(offset, rotation, scale, fieldOfView, duration, ease, mode, onFinished, useCurve,
+                    curve);
             }
         }
 
@@ -42,8 +50,27 @@ namespace DancingLineFanmade.Trigger
             if (!canBeTriggered)
             {
                 follower.follow = follow;
-                follower.Trigger(offset, rotation, scale, fieldOfView, duration, ease, mode, onFinished, useCurve, curve);
+                follower.Trigger(offset, rotation, scale, fieldOfView, duration, ease, mode, onFinished, useCurve,
+                    curve);
             }
+        }
+
+        public void SetInfo(Vector3 offset, Vector3 rotation, Vector3 scale, float fieldOfView, float duration,
+            Ease ease, RotateMode mode, UnityEvent onFinished)
+        {
+            this.offset = offset;
+            this.rotation = rotation;
+            this.scale = scale;
+            this.fieldOfView = fieldOfView;
+            this.duration = duration;
+            this.ease = ease;
+            this.mode = mode;
+            this.onFinished = onFinished;
+        }
+
+        public void Adjust(Vector3 rotation)
+        {
+            this.rotation = rotation;
         }
     }
 }
