@@ -18,7 +18,7 @@ MonoBehaviour:
   timeScale: 1
   gravity: {x: 0, y: -30, z: 0}
   playerHeadBoxColliderSize: {x: 0.3, y: 1, z: 0.3}
-  levelAudioClip: {fileID: 8300000, guid: 665730110d2b236428bb80bdf29cf63c, type: 3}
+  levelAudioClip: {fileID: 8300000, guid: 99cb990bc1684aa45b84d05501686d8a, type: 3}
   useCustomLevelTime: 0
   levelTotalTime: 0
   haveMultipleAudio: 0
